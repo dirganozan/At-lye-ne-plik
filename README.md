@@ -52,4 +52,4 @@ Open `index.html` in your browser to preview locally.
 
 ## 👨‍💻 Developer
 
-**Dırgan Özan** — [GitHub](https://github.com/dirganozan) · [Portfolio](https://dirganozan-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/d%C4%B1rgan-%C3%B6zan-45082435b)
+**Dırgan Özan** — [GitHub](https://github.com/dirganozan) · [Portfolio](https://dirganozan-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/dirganozan)
